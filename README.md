@@ -78,7 +78,7 @@
 <td align="center">📦<br/><b>64</b><br/><sub>GitHub Repositories</sub></td>
 <td align="center">⭐<br/><b>39</b><br/><sub>Repos Starred</sub></td>
 <td align="center">🎖️<br/><b>3</b><br/><sub>GitHub Achievements</sub></td>
-<td align="center">🟩<br/><b>450+</b><br/><sub>Total Commits</sub></td>
+<td align="center">🟩<br/><b>550+</b><br/><sub>Total Commits</sub></td>
 <td align="center">🔥<br/><b>200</b><br/><sub>LeetCode Current Streak</sub></td>
 <td align="center">📅<br/><b>500+</b><br/><sub>LeetCode Active Days</sub></td>
 <td align="center">👀<br/><b>475+</b><br/><sub>Profile Views</sub></td>
